@@ -63,3 +63,7 @@ Copy the keys because we will need it on the last step! 😎
 Finally, open the file `config/local_env.yml` and put your keys (**Client ID** and **Client Secret**) [in the right place](https://github.com/brunoao86/rails-third-party-auth/blob/master/config/local_env.yml#L2-L3), on **development** environment.
 
 *Note:* If your project is already running. Please, stop it and run it again to load the keys! :v:
+
+# Reference
+
+[Rich on Rails - Google Authentication in Ruby On Rails](https://richonrails.com/articles/google-authentication-in-ruby-on-rails/)
