@@ -6,6 +6,7 @@ Welcome to the rails-third-party-auth wiki!
 
 - [[How to configure Google Auth on the app]]
 - *How to configure Facebook Auth on the app (TODO)*
+- *How to configure Twitter Auth on the app (TODO)*
 - *How to deploy my app on Heroku (TODO)*
 
 # Documentation
